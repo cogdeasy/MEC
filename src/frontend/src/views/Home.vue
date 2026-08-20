@@ -135,7 +135,9 @@
         >
         <span class="" v-show="minutes >= 1"
           >Minutes
-          <span class="text-rrorange-600 font-semibold">{{ minutes }}</span></span
+          <span class="text-rrorange-600 font-semibold">{{
+            minutes
+          }}</span></span
         >
       </p>
     </div>

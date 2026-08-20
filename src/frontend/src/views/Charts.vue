@@ -12,27 +12,27 @@
 
 <script>
 export default {
-  props: ['costCalc'],
+  props: ["costCalc"],
   data: () => ({
     chartOptions: {
       chart: {
-        id: 'vuechart-example',
-        fontFamily: 'Inter, sans-serif',
-        foreColor: '#111111',
+        id: "vuechart-example",
+        fontFamily: "Inter, sans-serif",
+        foreColor: "#111111",
       },
       title: {
-        text: 'Rolls-Royce Meeting Efficiency Calculator',
-        style: { color: '#10069F' },
+        text: "Rolls-Royce Meeting Efficiency Calculator",
+        style: { color: "#10069F" },
       },
-      colors: ['#10069F', '#006dff', '#00bfbd', '#8a8a8f'],
-      grid: { borderColor: '#E5E5EA' },
+      colors: ["#10069F", "#006dff", "#00bfbd", "#8a8a8f"],
+      grid: { borderColor: "#E5E5EA" },
       xaxis: {
         categories: [1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998],
       },
     },
     series: [
       {
-        name: 'Meeting cost',
+        name: "Meeting cost",
         data: [30, 40, 35, 50, 49, 60, 70, 91],
       },
     ],

@@ -45,8 +45,7 @@ d
             class="
               mb-6
               shadow-sm
-              focus:ring-rrblue-800
-              focus:border-rrblue-800
+              focus:ring-rrblue-800 focus:border-rrblue-800
               block
               w-30
               sm:text-sm
@@ -165,8 +164,7 @@ d
                 class="
                   mb-6
                   shadow-sm
-                  focus:ring-rrblue-800
-                  focus:border-rrblue-800
+                  focus:ring-rrblue-800 focus:border-rrblue-800
                   block
                   w-full
                   sm:text-sm
@@ -190,8 +188,7 @@ d
                 class="
                   mb-6
                   shadow-sm
-                  focus:ring-rrblue-800
-                  focus:border-rrblue-800
+                  focus:ring-rrblue-800 focus:border-rrblue-800
                   block
                   w-full
                   sm:text-sm
@@ -226,8 +223,7 @@ d
                 class="
                   mb-6
                   shadow-sm
-                  focus:ring-rrblue-800
-                  focus:border-rrblue-800
+                  focus:ring-rrblue-800 focus:border-rrblue-800
                   block
                   w-full
                   sm:text-sm
