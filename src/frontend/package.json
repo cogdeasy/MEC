@@ -19,8 +19,6 @@
     "flush-promises": "^1.0.2",
     "moment": "^2.29.1",
     "nanoid": "^3.1.25",
-    "node-sass": "^7.0.0",
-    "package.json": "^2.0.1",
     "primeicons": "^4.1.0",
     "primevue": "^3.7.1",
     "vee-validate": "^4.4.9",
@@ -28,7 +26,6 @@
     "vue-apexcharts": "^1.6.2",
     "vue-axios": "^3.2.5",
     "vue-router": "^4.0.10",
-    "yarn": "^1.22.11",
     "yup": "^0.32.9"
   },
   "devDependencies": {
@@ -38,7 +35,7 @@
     "@tailwindcss/forms": "^0.3.3",
     "@tailwindcss/line-clamp": "^0.2.1",
     "@tailwindcss/typography": "^0.4.1",
-    "@vitejs/plugin-vue": "^1.6.1",
+    "@vitejs/plugin-vue": "^5.2.1",
     "@vue/compiler-sfc": "^3.2.7",
     "autoprefixer": "^10.3.2",
     "cypress": "^8.3.1",
@@ -53,7 +50,7 @@
     "tailwindcss": "^2.2.7",
     "trim-newlines": "^3.0.1",
     "typescript": "~3.9.3",
-    "vite": "^2.5.2"
+    "vite": "^5.4.11"
   },
   "eslintConfig": {
     "root": true,

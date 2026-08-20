@@ -17,8 +17,8 @@
             mb-16
             delay-100
             duration-200
-            bg-rrblue-400
-            hover:bg-rrblue-200
+            bg-rrblue-800
+            hover:bg-rrblue-600
             text-white
             font-semibold
             py-2

@@ -1,6 +1,13 @@
 <template>
   <div class="p-8">
-    <p class="text-bold font-bold pb-4">Meeting Efficiency Calculator (MEC)</p>
+    <img
+      class="h-16 w-auto mb-6"
+      src="../assets/img/rolls-royce-logo.png"
+      alt="Rolls-Royce"
+    />
+    <p class="text-bold font-bold pb-4">
+      Rolls-Royce Meeting Efficiency Calculator (MEC)
+    </p>
     <p>
       This web application calculates the cost of meetings based on a number of
       inputs. Upon saving the meeting, it stores that information in a SQL

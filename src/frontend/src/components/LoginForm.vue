@@ -58,7 +58,7 @@
       <span class="ml-4 pl-1 text-rrgrey-800">Remember Me<br /></span>
       <button
         class="
-          bg-rrblue-400
+          bg-rrblue-800
           text-white
           py-2
           rounded-lg

@@ -9,8 +9,8 @@ d
             class="
               delay-100
               duration-200
-              bg-rrblue-400
-              hover:bg-rrblue-200
+              bg-rrblue-800
+              hover:bg-rrblue-600
               text-white
               font-semibold
               py-2
@@ -45,8 +45,8 @@ d
             class="
               mb-6
               shadow-sm
-              focus:ring-bg-rrblue-400
-              focus:border-bg-rrblue-400
+              focus:ring-rrblue-800
+              focus:border-rrblue-800
               block
               w-30
               sm:text-sm
@@ -64,8 +64,8 @@ d
             class="
               delay-100
               duration-200
-              bg-rrblue-400
-              hover:bg-rrblue-200
+              bg-rrblue-800
+              hover:bg-rrblue-600
               text-white
               font-semibold
               py-2
@@ -84,8 +84,8 @@ d
             class="
               delay-100
               duration-200
-              bg-rrblue-400
-              hover:bg-rrblue-200
+              bg-rrblue-800
+              hover:bg-rrblue-600
               text-white
               font-semibold
               py-2
@@ -103,8 +103,8 @@ d
             class="
               delay-100
               duration-200
-              bg-rrblue-400
-              hover:bg-rrblue-200
+              bg-rrblue-800
+              hover:bg-rrblue-600
               text-white
               font-semibold
               py-2
@@ -165,8 +165,8 @@ d
                 class="
                   mb-6
                   shadow-sm
-                  focus:ring-bg-rrblue-400
-                  focus:border-bg-rrblue-400
+                  focus:ring-rrblue-800
+                  focus:border-rrblue-800
                   block
                   w-full
                   sm:text-sm
@@ -190,8 +190,8 @@ d
                 class="
                   mb-6
                   shadow-sm
-                  focus:ring-bg-rrblue-400
-                  focus:border-bg-rrblue-400
+                  focus:ring-rrblue-800
+                  focus:border-rrblue-800
                   block
                   w-full
                   sm:text-sm
@@ -226,8 +226,8 @@ d
                 class="
                   mb-6
                   shadow-sm
-                  focus:ring-bg-rrblue-400
-                  focus:border-bg-rrblue-400
+                  focus:ring-rrblue-800
+                  focus:border-rrblue-800
                   block
                   w-full
                   sm:text-sm
@@ -246,8 +246,8 @@ d
           class="
             delay-100
             duration-200
-            bg-rrblue-400
-            hover:bg-rrblue-200
+            bg-rrblue-800
+            hover:bg-rrblue-600
             text-white
             font-semibold
             py-2
@@ -376,7 +376,7 @@ export default {
     function onSubmit() {
       const rowVals = {
         meetingId: nanoid(),
-        date: Date.now(),
+        date: String(Date.now()),
         employeeNumber: parseInt(employeeNumber.value),
         time: parseInt(minutes.value),
         powerpoint: powerpoint.value,

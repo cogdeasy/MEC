@@ -136,8 +136,8 @@
                 class="
                   delay-100
                   duration-200
-                  bg-rrblue-400
-                  hover:bg-rrblue-200
+                  bg-rrblue-800
+                  hover:bg-rrblue-600
                   text-white
                   font-semibold
                   py-2
@@ -264,7 +264,7 @@ function sendRow(rowVals) {
 function onSubmit() {
   const rowVals: meetingItem = {
     meetingId: nanoid(),
-    date: Date.parse(meetingDate.value),
+    date: String(Date.parse(meetingDate.value)),
     employeeNumber: employeeNumber.value,
     time: minutes.value,
     totalCost: parseFloat(cost.value.toFixed(2)),

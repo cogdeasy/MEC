@@ -148,3 +148,6 @@ src/backend/tests/.coverage
 screenshots/
 nocodb/data/
 .npmrc
+# python virtual environments
+.venv/
+src/backend/meetings.db

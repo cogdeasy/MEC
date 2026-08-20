@@ -8,7 +8,7 @@
         mb-6
         float-right
         flex-col
-        text-rrpink-600
+        text-rrblue-800
         font-semibold
       "
     >

@@ -13,9 +13,12 @@
         leading-16
       "
     >
-      <div class="mr-2 ml-6">
+      <div class="mr-4 ml-6">
         <a href="/"
-          ><img class="w-8 mt-3" src="../assets/img/monogram.jpg"
+          ><img
+            class="h-10 mt-3 w-auto"
+            src="../assets/img/rolls-royce-logo.png"
+            alt="Rolls-Royce"
         /></a>
       </div>
       <div class="h-16">
@@ -32,7 +35,7 @@
             "
           >
             <span class="text-rrpink-400" v-if="env == 'development'">dev</span
-            >Meeting Efficiency Calculator
+            >Rolls-Royce Meeting Efficiency Calculator
           </div></router-link
         >
       </div>
@@ -46,7 +49,7 @@
               inline-block
               no-underline
               text-white
-              hover:text-white hover:bg-rrblue-400
+              hover:text-white hover:bg-rrblue-600
             "
           >
             About

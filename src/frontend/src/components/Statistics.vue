@@ -12,11 +12,11 @@
           py-2
           rounded-l-md
           border border-gray-300
-          bg-rrblue-400
+          bg-rrblue-800
           text-md
           font-medium
           text-white text-center
-          hover:bg-rrblue-200
+          hover:bg-rrblue-600
         "
         @click="lastThirtyDays = false"
       >
@@ -33,11 +33,11 @@
           py-2
           rounded-r-md
           border border-gray-300
-          bg-rrblue-400
+          bg-rrblue-800
           text-md
           font-medium
           text-white
-          hover:bg-rrblue-200
+          hover:bg-rrblue-600
         "
         @click="lastThirtyDays = true"
       >
@@ -62,7 +62,7 @@
         <dd class="mt-1 flex justify-between items-baseline md:block lg:flex">
           <div
             id="totalClicked"
-            class="flex items-baseline text-2xl font-semibold text-rrblue-600"
+            class="flex items-baseline text-2xl font-semibold text-rrblue-800"
           >
             {{ averageTime.toFixed(1) }}
             <span class="ml-2 text-sm font-medium text-rrgrey-900"> min </span>
@@ -74,7 +74,7 @@
         <dd class="mt-1 flex justify-between items-baseline md:block lg:flex">
           <div
             id="totalTime"
-            class="flex items-baseline text-2xl font-semibold text-rrblue-600"
+            class="flex items-baseline text-2xl font-semibold text-rrblue-800"
           >
             {{ totalTime }}
             <span class="ml-2 text-sm font-medium text-rrgrey-900"> min </span>
@@ -86,7 +86,7 @@
         <dd class="mt-1 flex justify-between items-baseline md:block lg:flex">
           <div
             id="totalCost"
-            class="flex items-baseline text-2xl font-semibold text-rrblue-600"
+            class="flex items-baseline text-2xl font-semibold text-rrblue-800"
           >
             ${{ totalCost.toFixed(2) }}
             <span class="ml-2 text-sm font-medium text-rrgrey-900"> USD </span>
@@ -98,7 +98,7 @@
         <dd class="mt-1 flex justify-between items-baseline md:block lg:flex">
           <div
             id="averageCost"
-            class="flex items-baseline text-2xl font-semibold text-rrblue-600"
+            class="flex items-baseline text-2xl font-semibold text-rrblue-800"
           >
             ${{ averageCost.toFixed(2) }}
             <span class="ml-2 text-sm font-medium text-rrgrey-900"> USD </span>
@@ -110,7 +110,7 @@
         <dd class="mt-1 flex justify-between items-baseline md:block lg:flex">
           <div
             id="totalSlides"
-            class="flex items-baseline text-2xl font-semibold text-rrblue-600"
+            class="flex items-baseline text-2xl font-semibold text-rrblue-800"
           >
             {{ totalSlides }}
             <span class="ml-2 text-sm font-medium text-rrgrey-900">
@@ -177,13 +177,17 @@ watch(
     totalTime.value = filteredRows.value.reduce(timeReducer, 0);
 
     // Average Meeting Time
-    averageTime.value = totalTime.value / filteredRows.value.length;
+    averageTime.value = filteredRows.value.length
+      ? totalTime.value / filteredRows.value.length
+      : 0;
 
     // Total Cost
     totalCost.value = filteredRows.value.reduce(costReducer, 0);
 
     // Average Meeting Cost
-    averageCost.value = totalCost.value / filteredRows.value.length;
+    averageCost.value = filteredRows.value.length
+      ? totalCost.value / filteredRows.value.length
+      : 0;
 
     // Total PowerPoint Slides
     totalSlides.value = filteredRows.value.reduce(slideReducer, 0);
