@@ -16,7 +16,7 @@
           class="
             mb-6
             shadow-sm
-            focus:ring-bg-rrblue-400 focus:border-bg-rrblue-400
+            focus:ring-rrblue-800 focus:border-rrblue-800
             block
             w-30
             sm:text-sm
@@ -37,7 +37,7 @@
           class="
             mb-6
             shadow-sm
-            focus:ring-bg-rrblue-400 focus:border-bg-rrblue-400
+            focus:ring-rrblue-800 focus:border-rrblue-800
             block
             w-full
             sm:text-sm
@@ -60,7 +60,7 @@
           class="
             mb-6
             shadow-sm
-            focus:ring-bg-rrblue-400 focus:border-bg-rrblue-400
+            focus:ring-rrblue-800 focus:border-rrblue-800
             block
             w-full
             sm:text-sm
@@ -83,7 +83,7 @@
           class="
             mb-6
             shadow-sm
-            focus:ring-bg-rrblue-400 focus:border-bg-rrblue-400
+            focus:ring-rrblue-800 focus:border-rrblue-800
             block
             w-full
             sm:text-sm
@@ -107,7 +107,7 @@
           class="
             mb-6
             shadow-sm
-            focus:ring-bg-rrblue-400 focus:border-bg-rrblue-400
+            focus:ring-rrblue-800 focus:border-rrblue-800
             block
             w-full
             h-16
@@ -123,19 +123,21 @@
       <p>
         <span>
           Cost $
-          <span class="text-red-500 font-semibold">{{
+          <span class="text-rrorange-600 font-semibold">{{
             costCalc.toFixed(2)
           }}</span></span
         ><br />
         <span class="" v-show="seconds < 60 && seconds != 0"
           >Seconds
-          <span class="text-red-500 w-14 font-semibold">{{
+          <span class="text-rrorange-600 w-14 font-semibold">{{
             seconds.toFixed(0)
           }}</span></span
         >
         <span class="" v-show="minutes >= 1"
           >Minutes
-          <span class="text-red-500 font-semibold">{{ minutes }}</span></span
+          <span class="text-rrorange-600 font-semibold">{{
+            minutes
+          }}</span></span
         >
       </p>
     </div>
@@ -152,11 +154,11 @@
           py-2
           rounded-l-md
           border border-gray-300
-          bg-rrblue-400
+          bg-rrblue-800
           text-md
           font-medium
           text-white
-          hover:bg-rrblue-200
+          hover:bg-rrblue-600
         "
         @click="timerEnabled = true"
       >
@@ -173,11 +175,11 @@
           px-4
           py-2
           border border-gray-300
-          bg-red-500
+          bg-rrorange-600
           text-md
           font-medium
           text-white
-          hover:bg-red-400
+          hover:bg-rrorange-400
         "
         @click="timerEnabled = false"
       >
@@ -194,11 +196,11 @@
           py-2
           rounded-r-md
           border border-gray-300
-          bg-rrblue-400
+          bg-rrblue-800
           text-md
           font-medium
           text-white
-          hover:bg-rrblue-200
+          hover:bg-rrblue-600
         "
         @click="(costCalc = 0), (seconds = 0)"
       >
@@ -212,8 +214,8 @@
           mr-6
           delay-100
           duration-200
-          bg-rrblue-400
-          hover:bg-rrblue-200
+          bg-rrblue-800
+          hover:bg-rrblue-600
           text-white
           font-semibold
           py-3
@@ -242,8 +244,8 @@
           mr-2
           delay-100
           duration-200
-          bg-rrblue-400
-          hover:bg-rrblue-200
+          bg-rrblue-800
+          hover:bg-rrblue-600
           text-white
           font-semibold
           py-3
@@ -351,7 +353,7 @@ function sendRow(rowVals) {
 function onSubmit() {
   const rowVals = {
     meetingId: nanoid(),
-    date: Date.now(),
+    date: String(Date.now()),
     employeeNumber: employeeNumber.value,
     time: minutes.value,
     totalCost: parseFloat(costCalc.value.toFixed(2)),

@@ -8,8 +8,12 @@ from mec.routes.meetings import routes as meetings
 from mec.routes import root
 
 Base.metadata.create_all(bind=engine)
-description = '<h2>Meeting Efficiency Organizer</h2><br><blockquote>A custom app built by <a href="mailto:Ian.Mungovan@Rolls-Royce.com">Ian Mungovan</a> and <a href="mailto:Josh.Haines@Rolls-Royce.com">Josh Haines</a> to demonstrate a number of key principles in the move towards DevSecOps.</blockquote>'
-app = FastAPI(title="MEC API", description=description, version="0.0.1")
+description = '<h2>Rolls-Royce Meeting Efficiency Organizer</h2><br><blockquote>A custom app built by <a href="mailto:Ian.Mungovan@Rolls-Royce.com">Ian Mungovan</a> and <a href="mailto:Josh.Haines@Rolls-Royce.com">Josh Haines</a> to demonstrate a number of key principles in the move towards DevSecOps.</blockquote>'
+app = FastAPI(
+    title="Rolls-Royce Meeting Efficiency Calculator API",
+    description=description,
+    version="0.0.1",
+)
 
 # CORS Stuff
 if os.environ.get("ENV") == "Local":

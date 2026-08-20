@@ -301,6 +301,7 @@ module.exports = {
     fontFamily: {
       sans: [
         "RR Pioneer",
+        "Inter",
         "-apple-system",
         "BlinkMacSystemFont",
         '"Segoe UI"',

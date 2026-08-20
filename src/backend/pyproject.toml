@@ -6,19 +6,15 @@ authors = [
     {name = "Josh Haines", email = "Josh@JoshHaines.com"},
 ]
 dependencies = [
-    "sqlalchemy~=1.4",
-    "pydantic==1.8.2",
-    "pip==21.1.1",
-    "msal==1.11.0",
-    "pyodbc==4.0.30",
-    "alembic==1.6.2",
-    "python-dotenv~=0.18",
-    "uvicorn~=0.14",
-    "fastapi~=0.66",
-    "icecream~=2.1",
-    "coverage~=5.5",
+    "sqlalchemy~=2.0",
+    "pydantic~=2.13",
+    "alembic~=1.19",
+    "python-dotenv~=1.2",
+    "uvicorn[standard]~=0.52",
+    "fastapi~=0.141",
+    "icecream~=2.2",
 ]
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 dynamic = ["classifiers"]
 license = {text = "MIT"}
 
@@ -44,9 +40,10 @@ verify_ssl = true
 
 [tool.pdm.dev-dependencies]
 test = [
-    "pytest~=6.2",
-    "coverage~=5.5",
-    "pytest-cov~=2.12",
+    "pytest~=9.1",
+    "coverage~=7.15",
+    "pytest-cov~=7.1",
+    "httpx~=0.28",
 ]
 
 [tool.black]

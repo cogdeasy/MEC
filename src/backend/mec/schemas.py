@@ -1,12 +1,13 @@
-""" 
-	Pydantic Models of our Sqlalchemy Models.  We're calling pydantic models "schemas"
-	to reduce confusion.
-
-	"Models are sqlalchemy db models
-	"Schemas" are pydantic data shape models.
 """
-from pydantic import BaseModel
-from mec.models import Meeting
+Pydantic Models of our Sqlalchemy Models.  We're calling pydantic models "schemas"
+to reduce confusion.
+
+"Models are sqlalchemy db models
+"Schemas" are pydantic data shape models.
+"""
+
+from pydantic import BaseModel, ConfigDict
+
 
 # Meeting
 class MeetingBase(BaseModel):
@@ -27,7 +28,6 @@ class MeetingCreate(MeetingBase):
 
 
 class Meeting(MeetingBase):
-    id: int
+    model_config = ConfigDict(from_attributes=True)
 
-    class Config:
-        orm_mode = True
+    id: int
